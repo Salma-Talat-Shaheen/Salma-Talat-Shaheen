@@ -1,9 +1,5 @@
 # 👋 Hello, I'm Salma T. S. Shaheen
 
-**Medical AI Researcher | Computer Vision & NLP | Teaching Assistant @UCAS**
-
----
-
 ###  About Me
 I am a final-year undergraduate researcher and Teaching Assistant at the **University College of Applied Sciences (UCAS)**. My work sits at the intersection of **Medical AI**, **Computer Vision**, and **NLP**. I am passionate about bridging the gap between theoretical algorithmic research and clinical applications.
 
