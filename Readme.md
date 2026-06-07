@@ -13,18 +13,9 @@ I specialize in building intelligent systems, ranging from **RAG-based architect
 
 ###  Technical Expertise
 - **Languages:** Python, C++, R.
-- **AI Domains:** Computer Vision (Medical Imaging), NLP (Clinical Text), Graph Attention Networks (GAT).
+- **AI Domains:** Computer Vision, NLP, Deep Learning Optomization.
 - **Advanced AI:** Multimodal Learning, Vision-Language Models (VLMs), RAG & AI Agents.
 - **Systems:** ROS, Embedded Systems, Pipeline Optimization.
 - **Core Research:** Model Regularization, Interpretability, Biomedical Data Representation.
-
----
-
-### Current Research Focus
-- **Biomedical Computing:** Optimizing architectures using **Focal Loss** and **Binary Cross-Entropy**.
-- **Clinical Metrics:** Implementing **Youden’s Index** for diagnostic validation.
-- **AI Agents & RAG:** Optimizing agentic workflows for domain-specific knowledge tasks.
-- **Multimodal Fusion:** Leveraging **Late Fusion architectures** for high-precision diagnostic screening.
-
 ---
 💬 *Feel free to reach out for research collaborations, engineering discussions, or academic inquiries.*
